@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "seed": 271828,
+  "anchor_date": "2026-11-25",
+  "synthetic_id_namespace": "Three-letter object code + twelve digits; optional TNG suffix for 18 characters",
+  "npi_namespace": "SIM-NPI-xxxxxxxx; not registry-issued",
+  "reserved_domain": ".invalid",
+  "objects": {
+    "User": 30,
+    "RecordType": 5,
+    "Account": 3500,
+    "Opportunity": 403,
+    "Contact": 3500,
+    "Case": 340,
+    "Location": 3500,
+    "Quote": 240,
+    "Contract": 216,
+    "Archive": 192,
+    "KeyFeature": 125,
+    "AccountProduct": 250,
+    "ProductUsage": 1000,
+    "License": 161
+  },
+  "scenarios": {
+    "Account Matcher": 500,
+    "Salesforce Data Lookup": 500,
+    "Location Analyzer": 500,
+    "Account Merge Checklist": 500,
+    "Health Check": 500
+  },
+  "intentional_missing_fields": "Blank values are training cases; every populated relationship resolves locally."
+}

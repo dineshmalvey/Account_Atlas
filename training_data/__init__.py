@@ -1,0 +1,2 @@
+"""Generated, fictional training data."""
+
